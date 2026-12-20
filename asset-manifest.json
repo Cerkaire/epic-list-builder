@@ -1,15 +1,41 @@
 {
   "files": {
-    "main.css": "/epic-list-builder/static/css/main.e6c13ad2.css",
-    "main.js": "/epic-list-builder/static/js/main.f09836e7.js",
+    "main.css": "/epic-list-builder/static/css/main.fa4e52f3.css",
+    "main.js": "/epic-list-builder/static/js/main.8f13e7ae.js",
     "static/js/453.f6757fed.chunk.js": "/epic-list-builder/static/js/453.f6757fed.chunk.js",
+    "static/media/rajdhani-devanagari-600-normal.woff2": "/epic-list-builder/static/media/rajdhani-devanagari-600-normal.2a6b82ce546e13225dfe.woff2",
+    "static/media/rajdhani-devanagari-500-normal.woff2": "/epic-list-builder/static/media/rajdhani-devanagari-500-normal.e46fa4e22161ea2f26f8.woff2",
+    "static/media/rajdhani-devanagari-700-normal.woff2": "/epic-list-builder/static/media/rajdhani-devanagari-700-normal.7cc574cec333563b401c.woff2",
+    "static/media/rajdhani-devanagari-600-normal.woff": "/epic-list-builder/static/media/rajdhani-devanagari-600-normal.6d4b7bb6d6d78bab028b.woff",
+    "static/media/rajdhani-devanagari-500-normal.woff": "/epic-list-builder/static/media/rajdhani-devanagari-500-normal.ee9590096b9f03079eee.woff",
+    "static/media/rajdhani-devanagari-700-normal.woff": "/epic-list-builder/static/media/rajdhani-devanagari-700-normal.ef6374e0116cae286161.woff",
+    "static/media/cinzel-latin-700-normal.woff": "/epic-list-builder/static/media/cinzel-latin-700-normal.77072f5d3ab7ff5b5a0a.woff",
+    "static/media/cinzel-latin-600-normal.woff": "/epic-list-builder/static/media/cinzel-latin-600-normal.6979d0bcc79acc77ce44.woff",
+    "static/media/rajdhani-latin-600-normal.woff2": "/epic-list-builder/static/media/rajdhani-latin-600-normal.074747861b7947302286.woff2",
+    "static/media/rajdhani-latin-700-normal.woff2": "/epic-list-builder/static/media/rajdhani-latin-700-normal.f9533e3bf198f5eefe14.woff2",
+    "static/media/cinzel-latin-600-normal.woff2": "/epic-list-builder/static/media/cinzel-latin-600-normal.089e424c9affa515b0f1.woff2",
+    "static/media/cinzel-latin-700-normal.woff2": "/epic-list-builder/static/media/cinzel-latin-700-normal.870b55242167a32533c6.woff2",
+    "static/media/rajdhani-latin-500-normal.woff2": "/epic-list-builder/static/media/rajdhani-latin-500-normal.3e314509784d46ecb9a8.woff2",
+    "static/media/rajdhani-latin-ext-600-normal.woff2": "/epic-list-builder/static/media/rajdhani-latin-ext-600-normal.5be2df156b0390bc905b.woff2",
+    "static/media/rajdhani-latin-ext-700-normal.woff2": "/epic-list-builder/static/media/rajdhani-latin-ext-700-normal.fabf25b531ff515c2a6c.woff2",
+    "static/media/rajdhani-latin-ext-500-normal.woff2": "/epic-list-builder/static/media/rajdhani-latin-ext-500-normal.f519f43efbbf257f258a.woff2",
+    "static/media/rajdhani-latin-600-normal.woff": "/epic-list-builder/static/media/rajdhani-latin-600-normal.81ac0977c7bccd17662c.woff",
+    "static/media/rajdhani-latin-700-normal.woff": "/epic-list-builder/static/media/rajdhani-latin-700-normal.6d058749506d6e2e8b92.woff",
+    "static/media/rajdhani-latin-500-normal.woff": "/epic-list-builder/static/media/rajdhani-latin-500-normal.ceed887513408768ec8d.woff",
+    "static/media/cinzel-latin-ext-700-normal.woff": "/epic-list-builder/static/media/cinzel-latin-ext-700-normal.52b584372389388041c2.woff",
+    "static/media/cinzel-latin-ext-600-normal.woff": "/epic-list-builder/static/media/cinzel-latin-ext-600-normal.c74a98b5a1d5ff0e3a0f.woff",
+    "static/media/rajdhani-latin-ext-600-normal.woff": "/epic-list-builder/static/media/rajdhani-latin-ext-600-normal.82c9d2265883a8e3ce05.woff",
+    "static/media/rajdhani-latin-ext-700-normal.woff": "/epic-list-builder/static/media/rajdhani-latin-ext-700-normal.067fce8ced86facd4d93.woff",
+    "static/media/rajdhani-latin-ext-500-normal.woff": "/epic-list-builder/static/media/rajdhani-latin-ext-500-normal.7960f5228550dc45d5ad.woff",
+    "static/media/cinzel-latin-ext-600-normal.woff2": "/epic-list-builder/static/media/cinzel-latin-ext-600-normal.5060efe63bbb3f9e1ebb.woff2",
+    "static/media/cinzel-latin-ext-700-normal.woff2": "/epic-list-builder/static/media/cinzel-latin-ext-700-normal.cb16f7db8c109902fa34.woff2",
     "index.html": "/epic-list-builder/index.html",
-    "main.e6c13ad2.css.map": "/epic-list-builder/static/css/main.e6c13ad2.css.map",
-    "main.f09836e7.js.map": "/epic-list-builder/static/js/main.f09836e7.js.map",
+    "main.fa4e52f3.css.map": "/epic-list-builder/static/css/main.fa4e52f3.css.map",
+    "main.8f13e7ae.js.map": "/epic-list-builder/static/js/main.8f13e7ae.js.map",
     "453.f6757fed.chunk.js.map": "/epic-list-builder/static/js/453.f6757fed.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e6c13ad2.css",
-    "static/js/main.f09836e7.js"
+    "static/css/main.fa4e52f3.css",
+    "static/js/main.8f13e7ae.js"
   ]
 }
